@@ -1,2 +1,9 @@
 http://www.instructables.com/id/Attendance-system-using-Raspberry-Pi-and-NFC-Tag-r/
 https://circuitdigest.com/microcontroller-projects/rfid-raspberry-pi-attendance-system
+https://circuitdigest.com/microcontroller-projects/getting-started-with-raspberry-pi
+
+**TRANSFERRING FILES FROM RASPBERRY PI** (probably FTP)
+https://www.raspberrypi.org/documentation/remote-access/ssh/scp.md
+http://raspberrywebserver.com/cgiscripting/sending-data-to-an-HTTP-server-get-and-post-methods.html
+https://www.raspberrypi.org/documentation/remote-access/ssh/sftp.md
+https://www.raspberrypi.org/documentation/remote-access/ftp.md
