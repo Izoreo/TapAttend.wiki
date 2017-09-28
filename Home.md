@@ -7,3 +7,4 @@ https://www.raspberrypi.org/documentation/remote-access/ssh/scp.md
 http://raspberrywebserver.com/cgiscripting/sending-data-to-an-HTTP-server-get-and-post-methods.html
 https://www.raspberrypi.org/documentation/remote-access/ssh/sftp.md
 https://www.raspberrypi.org/documentation/remote-access/ftp.md
+https://pimylifeup.com/raspberry-pi-lcd-16x2/ LCD to Raspberry pi
