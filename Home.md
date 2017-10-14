@@ -8,3 +8,4 @@ http://raspberrywebserver.com/cgiscripting/sending-data-to-an-HTTP-server-get-an
 https://www.raspberrypi.org/documentation/remote-access/ssh/sftp.md
 https://www.raspberrypi.org/documentation/remote-access/ftp.md
 https://pimylifeup.com/raspberry-pi-lcd-16x2/ LCD to Raspberry pi
+https://learn.sparkfun.com/tutorials/raspberry-gpio/c-wiringpi-setup WIRING PI setup
