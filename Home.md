@@ -10,4 +10,6 @@ https://www.raspberrypi.org/documentation/remote-access/ftp.md
 https://pimylifeup.com/raspberry-pi-lcd-16x2/ LCD to Raspberry pi
 https://cdn-learn.adafruit.com/downloads/pdf/adafruit-16x2-character-lcd-plus-keypad-for-raspberry-pi.pdf Running LCD
 http://www.instructables.com/id/RFID-RC522-Raspberry-Pi/ --RFID setup
+http://www.instructables.com/id/Raspberry-Pi-3-Model-B-MIFARE-RC522-RFID-Tag-Readi/ reading RFID
+http://www.instructables.com/id/RFID-RC522-Raspberry-Pi/ reading/writing to RFID
 https://learn.sparkfun.com/tutorials/raspberry-gpio/c-wiringpi-setup WIRING PI setup
