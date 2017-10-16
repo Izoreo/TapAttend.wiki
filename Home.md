@@ -13,3 +13,4 @@ http://www.instructables.com/id/RFID-RC522-Raspberry-Pi/ --RFID setup
 http://www.instructables.com/id/Raspberry-Pi-3-Model-B-MIFARE-RC522-RFID-Tag-Readi/ reading RFID
 http://www.instructables.com/id/RFID-RC522-Raspberry-Pi/ reading/writing to RFID
 https://learn.sparkfun.com/tutorials/raspberry-gpio/c-wiringpi-setup WIRING PI setup
+https://www.youtube.com/watch?v=PtKuQf8z7HI RFID setup vid
